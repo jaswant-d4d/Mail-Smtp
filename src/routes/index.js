@@ -3,7 +3,7 @@ import { sendEmail } from "../services/email.service.js";
 
 const router = express.Router();
 
-router.post("send-email", async (req, res) => {
+router.post("/send-email", async (req, res) => {
     try {
         const { to, subject, html, projectName } = req.body;
 

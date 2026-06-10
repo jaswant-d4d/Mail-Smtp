@@ -16,7 +16,7 @@ app.use(cors({
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-app.use("/", routes)
+app.use("/api", routes)
 
 app.get("/", async (req, res) => {
     res.json({ message: "SMTP Project Working Fine!" })
